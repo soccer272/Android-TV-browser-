@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A TV playing a video while pop-up windows bounce off its edge" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="560" rx="18" fill="#0E1116"/>
+  <text x="64" y="214" font-size="58" font-weight="700" fill="#F1F3F5">Couch Browser</text>
+  <text x="64" y="270" font-size="27" fill="#C9D0D8">Web video on your TV.</text>
+  <text x="64" y="306" font-size="27" fill="#C9D0D8">The pop-ups stay outside.</text>
+  <g>
+    <rect x="600" y="120" width="500" height="292" rx="14" fill="#2A323D"/>
+    <rect x="612" y="132" width="476" height="268" rx="6" fill="#151A21"/>
+    <path d="M612 330 L700 262 L770 312 L866 226 L980 318 L1088 262 V394 a6 6 0 0 1 -6 6 H618 a6 6 0 0 1 -6 -6 Z" fill="#26415A"/>
+    <circle cx="1010" cy="190" r="24" fill="#F2B84B"/>
+    <circle cx="850" cy="266" r="42" fill="#F1F3F5"/>
+    <path d="M838 244 l34 22 l-34 22 z" fill="#0E1116"/>
+    <rect x="636" y="376" width="428" height="6" rx="3" fill="#4A5563"/>
+    <rect x="636" y="376" width="150" height="6" rx="3" fill="#F2B84B"/>
+    <path transform="translate(872 286) scale(1.7)" d="M0 0 V22 L5.5 17 L9.5 26 L13.5 24.2 L9.6 15.6 L16.5 15 Z" fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="800" y="412" width="100" height="26" fill="#2A323D"/><rect x="750" y="436" width="200" height="10" rx="5" fill="#2A323D"/>
+  </g>
+  <g font-size="15" font-weight="600">
+    <g transform="translate(486 62) rotate(-9)"><rect width="158" height="92" rx="8" fill="#E8E4DA"/><rect width="158" height="22" rx="8" fill="#C94F3D"/><text x="18" y="60" fill="#3A3A3A">YOU WON!!!</text><path d="M138 6 l10 10 m0 -10 l-10 10" stroke="#fff" stroke-width="2.5"/></g>
+    <g transform="translate(492 392) rotate(8)"><rect width="170" height="92" rx="8" fill="#E8E4DA"/><rect width="170" height="22" rx="8" fill="#C94F3D"/><text x="18" y="60" fill="#3A3A3A">Update player</text><path d="M150 6 l10 10 m0 -10 l-10 10" stroke="#fff" stroke-width="2.5"/></g>
+    <g transform="translate(1010 440) rotate(-7)"><rect width="150" height="88" rx="8" fill="#E8E4DA"/><rect width="150" height="22" rx="8" fill="#C94F3D"/><text x="18" y="58" fill="#3A3A3A">Hot deals</text><path d="M130 6 l10 10 m0 -10 l-10 10" stroke="#fff" stroke-width="2.5"/></g>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="What happens when a page loads something, clicks something or plays a video" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="560" rx="18" fill="#0E1116"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8C97A4"/></marker></defs>
+  <g font-size="19" fill="#F1F3F5" font-weight="600">
+    <g fill="#1D232C"><rect x="40" y="50" width="250" height="120" rx="12"/><rect x="40" y="220" width="250" height="120" rx="12"/><rect x="40" y="390" width="250" height="120" rx="12"/></g>
+    <text x="62" y="88">The page wants</text><text x="62" y="113">to load a file</text>
+    <text x="62" y="258">The page wants</text><text x="62" y="283">to go somewhere</text>
+    <text x="62" y="428">The page starts</text><text x="62" y="453">a video</text>
+  </g>
+  <g font-size="16" fill="#AEB7C2"><text x="62" y="145">script, picture, frame, video</text><text x="62" y="315">pop-up, redirect, new tab</text><text x="62" y="485">.m3u8, .mpd, .mp4</text></g>
+  <g stroke="#8C97A4" stroke-width="2.5" marker-end="url(#a)"><path d="M292 110 H372"/><path d="M292 280 H372"/><path d="M292 450 H372"/><path d="M642 92 H718"/><path d="M642 130 H718"/><path d="M642 262 H718"/><path d="M642 300 H718"/><path d="M642 450 H718"/></g>
+  <g fill="none" stroke="#F2B84B" stroke-width="2.5"><rect x="380" y="50" width="260" height="120" rx="12"/><rect x="380" y="220" width="260" height="120" rx="12"/><rect x="380" y="390" width="260" height="120" rx="12"/></g>
+  <g font-size="19" fill="#F1F3F5" font-weight="600" text-anchor="middle">
+    <text x="510" y="104">Is it on an ad or</text><text x="510" y="129">tracker list?</text>
+    <text x="510" y="274">Did you click a link</text><text x="510" y="299">you could see?</text>
+    <text x="510" y="444">Remember the address</text><text x="510" y="469">and offer a button</text>
+  </g>
+  <g font-size="19" font-weight="600">
+    <text x="730" y="98" fill="#F08A76">Yes: page gets a blank</text><text x="730" y="136" fill="#8FD19E">No: it loads</text>
+    <text x="730" y="268" fill="#8FD19E">Yes: it opens</text><text x="730" y="306" fill="#F08A76">No: you stay where you are</text>
+    <text x="730" y="444" fill="#8FD19E">Watch it on the page,</text><text x="730" y="469" fill="#8FD19E">or in the TV player</text>
+  </g>
+</svg>

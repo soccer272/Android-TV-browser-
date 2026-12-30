@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Which remote key does what" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="520" rx="18" fill="#0E1116"/>
+  <rect x="420" y="36" width="160" height="448" rx="40" fill="#242B35"/>
+  <circle cx="500" cy="150" r="62" fill="#39434F"/><circle cx="500" cy="150" r="25" fill="#F2B84B"/>
+  <g fill="#F1F3F5"><path d="M500 96 l9 13 h-18z"/><path d="M500 204 l9 -13 h-18z"/><path d="M446 150 l13 -9 v18z"/><path d="M554 150 l-13 -9 v18z"/></g>
+  <text x="500" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#1A1405">OK</text>
+  <circle cx="462" cy="262" r="22" fill="#39434F"/><path d="M470 254 h-12 a8 8 0 0 0 0 16 h10 M462 248 l-7 6 l7 6" fill="none" stroke="#F1F3F5" stroke-width="2.6"/>
+  <circle cx="538" cy="262" r="22" fill="#39434F"/><path d="M528 255 h20 M528 262 h20 M528 269 h20" stroke="#F1F3F5" stroke-width="2.6"/>
+  <circle cx="500" cy="330" r="22" fill="#39434F"/><path d="M491 321 l10 9 l-10 9z M505 321 h4 v18 h-4z M512 321 h4 v18 h-4z" fill="#F1F3F5"/>
+  <g stroke="#F2B84B" stroke-width="2" fill="none"><path d="M438 130 H340"/><path d="M525 150 H660"/><path d="M440 262 H340"/><path d="M560 262 H660"/><path d="M522 330 H660"/></g>
+  <g font-size="22" font-weight="600" fill="#F1F3F5">
+    <text x="330" y="126" text-anchor="end">Arrows</text><text x="670" y="134">OK</text><text x="330" y="258" text-anchor="end">Back</text><text x="670" y="258">Menu</text><text x="670" y="326">Play/Pause</text>
+  </g>
+  <g font-size="18" fill="#B9C1CB">
+    <text x="330" y="152" text-anchor="end">Move the pointer.</text><text x="330" y="176" text-anchor="end">At the edge, the page scrolls.</text>
+    <text x="670" y="160">Click.</text><text x="670" y="184">Hold it to open the menu.</text>
+    <text x="330" y="284" text-anchor="end">Leave fullscreen,</text><text x="330" y="308" text-anchor="end">then go back a page.</text>
+    <text x="670" y="284">Opens the menu too, if you have it.</text>
+    <text x="670" y="352">Found a stream? Opens it</text><text x="670" y="376">in the TV player.</text>
+  </g>
+</svg>

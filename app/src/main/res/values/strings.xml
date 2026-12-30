@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Couch Browser</string>
+    <string name="address_hint">Search or type an address</string>
+    <string name="go">Go</string>
+    <string name="close_menu">Back to page</string>
+    <string name="page_back">Back</string>
+    <string name="page_forward">Forward</string>
+    <string name="page_reload">Reload</string>
+    <string name="play_stream">Play in TV player</string>
+    <string name="shields_on">Blocking: on</string>
+    <string name="shields_off">Blocking: off here</string>
+    <string name="cursor_on">Cursor: on</string>
+    <string name="cursor_off">Cursor: off</string>
+    <string name="cursor_slow">Speed: slow</string>
+    <string name="cursor_normal">Speed: normal</string>
+    <string name="cursor_fast">Speed: fast</string>
+    <string name="zoom_out">Smaller</string>
+    <string name="zoom_in">Larger</string>
+    <string name="update_lists">Update lists</string>
+    <string name="updating_lists">Updating…</string>
+    <string name="lists_updated">Filter lists are up to date</string>
+    <string name="lists_failed">Some lists could not be updated. The current ones stay in use.</string>
+    <string name="clear_data">Clear browsing data</string>
+    <string name="clear_data_title">Clear browsing data?</string>
+    <string name="clear_data_message">This signs you out of all sites and removes cookies, stored site data and history. Bookmarks stay.</string>
+    <string name="data_cleared">Browsing data cleared</string>
+    <string name="insecure">This page is not encrypted. Don\'t type passwords here.</string>
+    <string name="slots_title">Bookmarks. Hold OK to change one.</string>
+    <string name="slot_empty">Add a site</string>
+    <string name="slot_edit">Change bookmark</string>
+    <string name="slot_name">Name</string>
+    <string name="slot_address">Address</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear">Clear</string>
+    <string name="help">On a page: arrows move the cursor, OK clicks, hold OK for this menu.</string>
+    <string name="status_loading">Getting the ad lists ready. Pages wait until that is done.</string>
+    <string name="status">%1$s ad domains and %2$s rules loaded. Blocked on this page: %3$d.</string>
+    <string name="stopped_jump">Stopped a jump to %1$s</string>
+    <string name="open_anyway">Open anyway</string>
+    <string name="page_crashed">The page stopped working</string>
+    <string name="no_webview">Android System WebView is missing or switched off. Update it in the Play Store, then open this app again.</string>
+</resources>

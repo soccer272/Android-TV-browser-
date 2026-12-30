@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_live">Live</string>
+    <string name="player_quality">Quality</string>
+    <string name="player_audio_mode_surround">Sound: Surround</string>
+    <string name="player_audio_mode_stereo">Sound: Stereo</string>
+
+    <string name="player_try_again">Try again</string>
+    <string name="player_back_to_page">Back to page</string>
+
+    <string name="player_notice_retrying">Connection problem. Trying again.</string>
+    <string name="player_notice_stereo_unavailable">This sound can\'t be turned into stereo here. Using surround.</string>
+    <string name="player_notice_no_audio">This device can\'t play the sound in this stream.</string>
+    <string name="player_notice_no_video">This device can\'t show the picture in this stream.</string>
+
+    <string name="player_error_title">This stream can\'t be played</string>
+    <string name="player_error_drm">The stream is protected and has to be played on the page.</string>
+    <string name="player_error_connection">The connection was lost or is too slow.</string>
+    <string name="player_error_refused">The site refused the stream (error %1$d). The link may have expired. Go back and start the video again.</string>
+    <string name="player_error_gone">The stream is no longer there (error %1$d).</string>
+    <string name="player_error_server">The stream\'s server answered with error %1$d.</string>
+    <string name="player_error_cleartext">The stream uses an unencrypted connection, which is not allowed.</string>
+    <string name="player_error_network">The stream could not be loaded.</string>
+    <string name="player_error_format">The stream is damaged or in a format this player can\'t read.</string>
+    <string name="player_error_decoder">This device can\'t decode the stream.</string>
+    <string name="player_error_audio_output">The sound output could not be started.</string>
+    <string name="player_error_unknown">Something went wrong (%1$s).</string>
+
+    <string name="player_info_separator" translatable="false">" · "</string>
+    <string name="player_info_resolution" translatable="false">%1$d x %2$d</string>
+    <string name="player_info_passthrough">passed through as %1$s</string>
+    <string name="player_info_offload">decoded by the audio hardware</string>
+    <string name="player_info_decoded">decoded, output %1$s</string>
+
+    <string name="player_channels_mono">mono</string>
+    <string name="player_channels_stereo" translatable="false">2.0</string>
+    <string name="player_channels_5_1" translatable="false">5.1</string>
+    <string name="player_channels_7_1" translatable="false">7.1</string>
+    <string name="player_channels_other">%1$d channels</string>
+
+    <string name="player_codec_h264" translatable="false">H.264</string>
+    <string name="player_codec_hevc" translatable="false">HEVC</string>
+    <string name="player_codec_vp9" translatable="false">VP9</string>
+    <string name="player_codec_av1" translatable="false">AV1</string>
+    <string name="player_codec_mpeg2" translatable="false">MPEG-2</string>
+    <string name="player_codec_dolby_vision" translatable="false">Dolby Vision</string>
+    <string name="player_codec_aac" translatable="false">AAC</string>
+    <string name="player_codec_mp3" translatable="false">MP3</string>
+    <string name="player_codec_ac3" translatable="false">AC-3</string>
+    <string name="player_codec_eac3" translatable="false">E-AC-3</string>
+    <string name="player_codec_eac3_joc" translatable="false">E-AC-3 JOC</string>
+    <string name="player_codec_ac4" translatable="false">AC-4</string>
+    <string name="player_codec_truehd" translatable="false">TrueHD</string>
+    <string name="player_codec_dts" translatable="false">DTS</string>
+    <string name="player_codec_dts_hd" translatable="false">DTS-HD</string>
+    <string name="player_codec_opus" translatable="false">Opus</string>
+    <string name="player_codec_flac" translatable="false">FLAC</string>
+    <string name="player_codec_unknown">unknown format</string>
+</resources>

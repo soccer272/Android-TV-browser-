@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+captures/
+*.apk
+*.aab
+# Peter Lowe's list, fetched by hand for one test
+/app/src/test/resources/independent-ad-domains.txt
+keystore.properties
+# Notes and paths for this PC only
+/local/
