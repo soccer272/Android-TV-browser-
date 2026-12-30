@@ -27,8 +27,16 @@ jobs:
           java-version: "17"
       - name: Build, unit tests and lint
         run: |
+          set -o pipefail
           chmod +x gradlew
-          ./gradlew assembleDebug testDebugUnitTest lintDebug --no-daemon
+          ./gradlew assembleDebug testDebugUnitTest lintDebug --continue --no-daemon --console=plain 2>&1 | tee build.log
+      - name: Show why it failed
+        if: failure()
+        run: |
+          # The full log is only visible after signing in. This note is visible to everyone.
+          note=$(grep -vE '^(> Task .*(UP-TO-DATE|NO-SOURCE|SKIPPED)?$|Download)' build.log | grep -A12 -E 'FAILED|went wrong|^e: |error:' | head -c 3500)
+          note="${note//'%'/'%25'}"; note="${note//$'\n'/'%0A'}"
+          echo "::error title=Build failed::$note"
 
   page-guard:
     runs-on: ubuntu-latest
