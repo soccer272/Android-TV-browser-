@@ -5,6 +5,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
 import org.junit.Test
+import tv.couchbrowser.filter.Domains
 import tv.couchbrowser.filter.FilterListParser
 import tv.couchbrowser.filter.Types
 
@@ -79,7 +80,10 @@ class BundledListsTest {
     }
 
     @Test fun decisionsAreFast() {
-        val urls = legitimate.map { it[0] } + adDomains.take(2_000).map { "https://$it/serve/banner/ad.js?slot=top&w=728&h=90" }
+        // Many different addresses: with only a few, the first slow calls of a fresh process would decide the result.
+        val hosts = legitimate.mapNotNull { Domains.hostOf(it[0]) }
+        val urls = legitimate.map { it[0] } +
+            (0 until 2_000).map { "https://cdn$it.${hosts[it % hosts.size]}/serve/banner$it/ad.js?slot=top&w=728&h=90" }
         repeat(5) { for (url in urls) engine.shouldBlock(url, Types.SCRIPT, "watch.example.org") }
         val times = LongArray(urls.size * 3)
         var i = 0
